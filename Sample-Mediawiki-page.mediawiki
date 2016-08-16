@@ -1,0 +1,298 @@
+
+Save page
+ 
+Insert
+Help:Sample page
+
+Use British English
+
+
+
+ 
+ 
+
+
+This photo of our world is called The Blue Marble.
+Insert paragraph
+Our world is a planet where human beings have formed many societies.
+Nobody knows whether there are intelligent beings on other worlds.
+
+Insert paragraph
+There are about one septillion (1024) worlds in the universe.
+Authors sometimes invent new worlds.
+
+They use these worlds as the settings for their stories.
+
+Some authors invent worlds that have magic.
+World literature[edit]
+World literature is literature that is read by many people all over our world.
+
+World literature is different from national literature.
+
+I am more and more convinced that poetry is the universal possession of mankind, revealing itself everywhere and at all times in hundreds and hundreds of men. . . . I therefore like to look about me in foreign nations, and advise everyone to do the same. National literature is now a rather unmeaning term; the epoch of world literature is at hand. – Johann Wolfgang von Goethe, 1827
+Worlds in literature[edit]
+Insert paragraph
+
+Characters in science fiction stories may travel to other worlds
+Creating a different world is a literary device used by authors to illustrate ideas.↵By placing the story in the setting of a different world, the author can change the way that things happen.↵For example, the author might imagine a world that has very little water or a world that has very little dry land.↵Deciding what a world looks like and how the world works is called world-building.↵Thinking about their world helps the author make good choices about what happens to the characters in the story.
+
+Some authors think about many details, such as what languages the characters speak and what the architecture is on the world.
+Worlds in science fiction[edit]
+Science fiction stories often use different worlds.
+
+Insert paragraph
+Frank Herbert's famous Dune series focused on a world called Arrakis, which produced a very rare and very important spice.
+Often a science-fiction story will involve multiple worlds.
+
+The Foundation series by Isaac Asimov was set in a galaxy with thousands of populated worlds.↵Asimov wrote the first books in the 1950s.↵In 1982, he published another book, called Foundation's Edge (ISBN 0385177259).↵The Star Wars movies had a several important worlds, and characters traveled between them.
+
+Some authors of science fiction worlds try to make them scrupulously obey the laws of physics.
+Fantasy worlds[edit]
+Fantasy worlds are fictional worlds that use magic.
+
+This magic may involve saying magic words, using magical objects, or performing magical rituals.
+
+Examples of fantasy worlds
+
+Author
+World
+Source
+Description
+J.R.R. Tolkien
+Middle Earth
+The Lord of the Rings trilogy
+Middle-earth has some qualities similar to Mediæval Europe. The author added magical creatures like elves and wizards. At the end of the story, some magical creatures leave the world.
+J.R.R. Tolkien
+Arda
+The Silmarillion
+Arda is our world, but in a fictional time. Middle-earth is actually a continent of the world.
+C. S. Lewis 
+Narnia
+The Chronicles of Narnia series
+The whole world is named after the principal country, Narnia. It features a powerful lion, an evil witch, giants, dragons, and some magical devices. This world is flat.
+Piers Anthony
+Xanth
+The Magic of Xanth
+This world has many magical things. It is connected to modern America. Each creature in Xanth has a unique magical talent. These talents are usually minor. Translating the book is difficult because of the many silly puns. These make sense in English but not necessarily in other languages.
+Insert paragraph
+Music[edit]
+Music is made around the world.
+
+The music may be a simple song for children, like this:
+
+<<
+  \relative c'' {
+    \key g \major
+    \time 6/8
+    d4 b8 c4 a8 | d4 b8 g4 g8 |
+    a4 b8 c[ b] a | d4 b8 g4. |
+  }
+  \addlyrics {
+    Girls and boys come | out to play,
+    The | moon doth shine _ as | bright as day; |
+  }
+>>
+ 
+0:00
+
+
+
+The music may be part of a complex symphony.↵This score shows part of a famous section of the Symphony No. 9 in D minor by Ludwig van Beethoven:
+
+
+<<
+\new StaffGroup <<
+  \new Staff {
+  \set Staff.instrumentName = #"V1"
+  \set Staff.midiInstrument = #"violin"
+    \relative c'' {
+      \time 4/4
+      \key d \major
+      \clef treble
+
+      fis2(_\markup { \dynamic p \italic dolce }^\markup { \italic arco } g4 a) | a4( g fis e) | d2( e4 fis) | fis4.( e8) e2 |
+    }
+  }
+  \new Staff {
+  \set Staff.instrumentName = #"V2"
+  \set Staff.midiInstrument = #"violin"
+    \relative c' {
+      \time 4/4
+      \key d \major
+      \clef treble
+
+      fis4( d e fis) | d4.( e8 fis d b cis) | a4 a'2 a4( | a)( e cis8) e( fis g) |
+    }
+  }
+  \new Staff {
+  \set Staff.instrumentName = #"Va"  
+  \set Staff.midiInstrument = #"viola"
+    \relative c'' {
+      \time 4/4
+      \key d \major
+      \clef alto
+
+      a2( d,) | b4.( cis8 d4) g( | g)( fis e d)( | d)( cis b a) |
+    }
+  }
+  \new Staff {
+  \set Staff.instrumentName = #"Vc"
+  \set Staff.midiInstrument = #"cello"
+    \relative c'' {
+      \time 4/4
+      \key d \major
+      \clef bass
+
+      a2( d,) | b4.( cis8 d4) g( | g)( fis e d)( | d)( cis b a) |
+    }
+  }
+  \new Staff {
+  \set Staff.instrumentName = #"Db"
+  \set Staff.midiInstrument = #"contrabass"
+    \relative c {
+      \time 4/4
+      \key d \major
+      \clef bass
+
+      d1( | d)( | d4) d( cis b) | a2( a8) g'( fis e) |
+    }
+  }
+>>
+>>
+ 
+0:00
+
+
+
+Languages in the world[edit]
+The Egyptians used pictures to write their language.
+
+The pictures are called hieroglyphics.↵This is what they look like:
+
+
+ 
+
+
+A1	B2	D4	E5
+Insert paragraph
+F6	p p p
+t t t
+Once upon a time, Greek and Latin were spoken by most traders in the Western world.↵Before then, traders learned the languages of nearby cities.
+
+Ancient traders did not travel around the world.
+Some languages are spoken in many parts of the world. These are called world languages. As of 2015, English is the most common world language. Previously, French was the most popular language in the West. Chinese was used by traders in all of East Asia for centuries. Arabic is common in the Middle East, Northern Africa, and other parts of the world.
+
+World health[edit]
+Insert paragraph
+International health organisations
+
+World Health Organisation
+International Red Cross and Red Crescent Movement
+Médecins Sans Frontières‎
+v · d · e
+The World Health Organisation (French: Organisation mondiale de la santé) is an international organisation for public health.[1] It is part of the United Nations. The World Health Organisation began in 1948.[1]
+
+Its goal is for everyone in the world to be healthy and safe. It studies public health and tells governments and other organisations how to help people become healthy.
+The organisation counts the number of people with health problems. These health problems include influenza, HIV infection, and depression. It also counts the number of people who have other problems, such as dirty water, hunger, and violence.
+
+Mental health is also important.
+
+[2]
+
+People with mental health problems such as depression often die ten years early.
+The World Bank is also interested in health.
+
+[3]
+
+Poor health affects the economy of a country.
+Poetry[edit]
+This poem by John Donne mentions the world:
+
+Her death hath taught us dearly that thou art
+Corrupt and mortal in thy purest part.
+Let no man say, the world itself being dead,
+'Tis labour lost to have discovered
+The world's infirmities, since there is none
+Alive to study this dissection;
+For there's a kind of world remaining still,
+Though she which did inanimate and fill
+The world, be gone...
+
+Insert paragraph
+The entire poem can be read at Wikisource.
+Shape of our world[edit]
+Insert paragraph
+Our world is not a perfect sphere. It is slightly flattened.
+This is the mathematical formula for measuring the flatness of a sphere:
+
+
+{\displaystyle {\begin{aligned}f&={\frac {a-b}{a}}.\end{aligned}}}
+
+
+For our world, {\textstyle f\,\!} is approximately 0.3%. The Moon is rounder. For the Moon, {\textstyle f\,\!} is approximately 0.1%. Jupiter is flatter. For Jupiter, {\textstyle f\,\!} is approximately 6.5%.
+
+Local planets[edit]
+Our world is a planet. There are several types of planets in our solar system:
+
+Terrestrial planets
+Giant planets
+Gas giants
+Ice giants
+These are the planets in our solar system:
+
+Four terrestrial planets
+Mercury
+Venus
+Earth
+One satellite, called the Moon
+Mars
+Two gas giants
+Jupiter
+Four large satellites
+63 other satellites
+Saturn
+62 satellites. Some are very small.
+Seven are large. The largest, called Titan, is larger than the planet Mercury.
+Two ice giants
+Uranus
+Five satellites
+22 other satellites
+Neptune
+One satellite, called Triton
+Gallery[edit]
+Insert paragraph
+Local planets (not to scale)
+
+Mercury
+ 
+
+Venus
+ 
+
+Earth
+ 
+
+Mars
+ 
+
+Jupiter
+ 
+
+Saturn
+ 
+
+Uranus
+ 
+
+Neptune
+Insert paragraph
+Footnotes[edit]
+Insert paragraph
+Burci, Gian Luca; Vignes, Claude-Henri (2004). World Health Organization. Kluwer Law International. ISBN 9789041122735. Pages 15–20.
+Walker, Elizabeth Reisinger (2015-04-01). "Mortality in mental disorders and global disease burden implications: a systematic review and meta-analysis". JAMA psychiatry 72 (4): 334-341. doi:10.1001/jamapsychiatry.2014.2502. ISSN 2168-6238. PMID 25671328. PMC:4461039.  
+Mock, Charles N. (2015-05-30). "Essential surgery: key messages from Disease Control Priorities, 3rd edition". Lancet (London, England) 385 (9983): 2209-2219. doi:10.1016/S0140-6736(15)60091-5. ISSN 1474-547X. PMID 25662414.
+Insert paragraph
+External links[edit]
+Insert paragraph
+Example link – an external link to example.com
+[1] – an external link without a label
