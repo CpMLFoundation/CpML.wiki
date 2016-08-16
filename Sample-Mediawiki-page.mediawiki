@@ -1,86 +1,172 @@
+{{Use British English}} 
+<languages/>
+[[File:The Earth seen from Apollo 17.jpg|alt=<translate><!--T:1-->
+A view of the Earth taken from outer space</translate>|thumb|<translate><!--T:2-->
+This photo of our world is called ''The Blue Marble''.</translate>|300x300px]]
+<translate>
+<!--T:3-->
+Our '''world''' is a planet where human beings have formed many societies.  
 
-Save page
- 
-Insert
-Help:Sample page
+<!--T:4-->
+Nobody knows whether there are intelligent beings on other worlds.</translate>
+<translate>
+<!--T:5-->
+There are about one septillion (10<sup>24</sup>) worlds in the universe.
 
-Use British English
-
-
-
- 
- 
-
-
-This photo of our world is called The Blue Marble.
-Insert paragraph
-Our world is a planet where human beings have formed many societies.
-Nobody knows whether there are intelligent beings on other worlds.
-
-Insert paragraph
-There are about one septillion (1024) worlds in the universe.
-Authors sometimes invent new worlds.
-
-They use these worlds as the settings for their stories.
-
+<!--T:6-->
+Authors sometimes invent new worlds.</translate>
+<translate>
+<!--T:7-->
+They use these worlds as the settings for their stories.</translate>
+<translate>
+<!--T:8-->
 Some authors invent worlds that have magic.
-World literature[edit]
-World literature is literature that is read by many people all over our world.
 
+== World literature == <!--T:9-->
+
+<!--T:10-->
+World literature is literature that is read by many [[<tvar|people>Special:MyLanguage/people</>|people]] all over our world.</translate>
+<translate>
+<!--T:11-->
 World literature is different from national literature.
+</translate>
 
-I am more and more convinced that poetry is the universal possession of mankind, revealing itself everywhere and at all times in hundreds and hundreds of men. . . . I therefore like to look about me in foreign nations, and advise everyone to do the same. National literature is now a rather unmeaning term; the epoch of world literature is at hand. – Johann Wolfgang von Goethe, 1827
-Worlds in literature[edit]
-Insert paragraph
+<blockquote><translate><!--T:12-->
+I am more and more convinced that poetry is the universal possession of mankind, revealing itself everywhere and at all times in hundreds and hundreds of men. . . .</translate> <translate><!--T:13-->
+I therefore like to look about me in foreign nations, and advise everyone to do the same.</translate> <translate><!--T:14-->
+National literature is now a rather unmeaning term; the epoch of world literature is at hand.</translate> – <translate><!--T:15-->
+Johann Wolfgang von Goethe, 1827</translate></blockquote>
 
-Characters in science fiction stories may travel to other worlds
-Creating a different world is a literary device used by authors to illustrate ideas.↵By placing the story in the setting of a different world, the author can change the way that things happen.↵For example, the author might imagine a world that has very little water or a world that has very little dry land.↵Deciding what a world looks like and how the world works is called world-building.↵Thinking about their world helps the author make good choices about what happens to the characters in the story.
+<translate>
+== Worlds in literature == <!--T:16-->
+</translate>
+[[File:951020 STS73 Columbia launch.jpg|alt=<translate><!--T:17-->
+A space shuttle in the sky</translate>|thumb|<translate><!--T:18-->
+Characters in science fiction stories may travel to other worlds</translate>]]
 
-Some authors think about many details, such as what languages the characters speak and what the architecture is on the world.
-Worlds in science fiction[edit]
-Science fiction stories often use different worlds.
+<translate>
+<!--T:19-->
+Creating a different world is a literary device used by authors to illustrate ideas.</translate>
+<translate>
+<!--T:20-->
+By placing the story in the setting of a different world, the author can change the way that things happen.</translate>
+<translate>
+<!--T:21-->
+For example, the author might imagine a world that has very little water or a world that has very little dry land.</translate>
+<translate>
+<!--T:22-->
+Deciding what a world looks like and how the world works is called ''world-building''.</translate>
+<translate>
+<!--T:23-->
+Thinking about their world helps the author make good choices about what happens to the characters in the story.</translate>
+<translate>
+<!--T:24-->
+Some authors think about many details, such as what [[<tvar|langs>Special:MyLanguage/languages</>|languages]] the characters speak and what the [[<tvar|arch>Special:MyLanguage/architecture</>|architecture]] is on the world.
 
-Insert paragraph
-Frank Herbert's famous Dune series focused on a world called Arrakis, which produced a very rare and very important spice.
-Often a science-fiction story will involve multiple worlds.
+=== Worlds in science fiction === <!--T:25-->
 
-The Foundation series by Isaac Asimov was set in a galaxy with thousands of populated worlds.↵Asimov wrote the first books in the 1950s.↵In 1982, he published another book, called Foundation's Edge (ISBN 0385177259).↵The Star Wars movies had a several important worlds, and characters traveled between them.
+<!--T:26-->
+Science fiction stories often use different worlds.</translate>
+<translate>
+<!--T:27-->
+Frank Herbert's famous ''Dune'' series focused on a world called Arrakis, which produced a very rare and very important spice.
 
+<!--T:28-->
+Often a science-fiction story will involve multiple worlds.</translate>
+<translate>
+<!--T:29-->
+The ''Foundation'' series by Isaac Asimov was set in a galaxy with thousands of populated worlds.</translate>
+<translate>
+<!--T:30-->
+Asimov wrote the first books in the 1950s.</translate>
+<translate>
+<!--T:31-->
+In 1982, he published another book, called ''Foundation's Edge'' (ISBN 0385177259).</translate>
+<translate>
+<!--T:32-->
+The Star Wars movies had a several important worlds, and characters traveled between them.</translate>
+<translate>
+<!--T:33-->
 Some authors of science fiction worlds try to make them scrupulously obey the laws of physics.
-Fantasy worlds[edit]
-Fantasy worlds are fictional worlds that use magic.
 
-This magic may involve saying magic words, using magical objects, or performing magical rituals.
+=== Fantasy worlds === <!--T:34-->
 
-Examples of fantasy worlds
+<!--T:35-->
+Fantasy worlds are fictional worlds that use magic.</translate>
+<translate>
+<!--T:36-->
+This magic may involve saying [[<tvar|magic>Special:MyLanguage/magic words</>|magic words]], using magical objects, or performing [[<tvar|backup>Special:MyLanguage/backup</>|magical rituals]].
+</translate>
+{| class="wikitable"
+|+<translate><!--T:37-->
+Examples of fantasy worlds</translate>
+!<translate><!--T:38-->
+Author</translate>
+!<translate><!--T:39-->
+World</translate>
+!<translate><!--T:40-->
+Source</translate>
+!<translate><!--T:41-->
+Description</translate>
+|-
+|<translate><!--T:42-->
+J.R.R. Tolkien</translate>
+|<translate><!--T:43-->
+Middle Earth</translate>
+|<translate><!--T:44-->
+''The Lord of the Rings'' trilogy</translate>
+|<translate><!--T:45-->
+Middle-earth has some qualities similar to Mediæval Europe.</translate> <translate><!--T:46-->
+The author added magical creatures like elves and wizards.</translate> <translate><!--T:47-->
+At the end of the story, some magical creatures leave the world.</translate>
+|-
+|<translate><!--T:48-->
+J.R.R. Tolkien</translate>
+|<translate><!--T:49-->
+Arda</translate>
+|<translate><!--T:50-->
+''The Silmarillion''</translate>
+|<translate><!--T:51-->
+Arda is our world, but in a fictional time.</translate> <translate><!--T:52-->
+Middle-earth is actually a continent of the world.</translate>
+|-
+|<translate><!--T:53-->
+C. S. Lewis </translate>
+|<translate><!--T:54-->
+Narnia</translate>
+|<translate><!--T:55-->
+''The Chronicles of Narnia'' series</translate>
+|<translate><!--T:56-->
+The whole world is named after the principal country, Narnia.</translate> <translate><!--T:57-->
+It features a powerful lion, an evil witch, giants, dragons, and some magical devices.</translate> <translate><!--T:58-->
+This world is flat.</translate>    
+|-
+|<translate><!--T:59-->
+Piers Anthony</translate>
+|<translate><!--T:60-->
+Xanth</translate> 
+|<translate><!--T:61-->
+''The Magic of Xanth''</translate>
+|<translate><!--T:62-->
+This world has many magical things.</translate> <translate><!--T:63-->
+It is connected to modern America.</translate> <translate><!--T:64-->
+Each creature in Xanth has a unique magical talent.</translate> <translate><!--T:65-->
+These talents are usually minor.</translate> <translate><!--T:66-->
+Translating the book is difficult because of the many silly puns.</translate> <translate><!--T:67-->
+These make sense in English but not necessarily in other languages.</translate>  
+|}
 
-Author
-World
-Source
-Description
-J.R.R. Tolkien
-Middle Earth
-The Lord of the Rings trilogy
-Middle-earth has some qualities similar to Mediæval Europe. The author added magical creatures like elves and wizards. At the end of the story, some magical creatures leave the world.
-J.R.R. Tolkien
-Arda
-The Silmarillion
-Arda is our world, but in a fictional time. Middle-earth is actually a continent of the world.
-C. S. Lewis 
-Narnia
-The Chronicles of Narnia series
-The whole world is named after the principal country, Narnia. It features a powerful lion, an evil witch, giants, dragons, and some magical devices. This world is flat.
-Piers Anthony
-Xanth
-The Magic of Xanth
-This world has many magical things. It is connected to modern America. Each creature in Xanth has a unique magical talent. These talents are usually minor. Translating the book is difficult because of the many silly puns. These make sense in English but not necessarily in other languages.
-Insert paragraph
-Music[edit]
+<translate>
+== Music == <!--T:124-->
+
+<!--T:125-->
 Music is made around the world.
 
+<!--T:126-->
 The music may be a simple song for children, like this:
+</translate>
 
-<<
+<score lang="lilypond" vorbis="1"><<
   \relative c'' {
     \key g \major
     \time 6/8
@@ -91,15 +177,17 @@ The music may be a simple song for children, like this:
     Girls and boys come | out to play,
     The | moon doth shine _ as | bright as day; |
   }
->>
- 
-0:00
+>></score>
 
+<translate>
+<!--T:127-->
+The music may be part of a complex symphony.</translate>
+<translate>
+<!--T:128-->
+This score shows part of a famous section of the Symphony No. 9 in D minor by Ludwig van Beethoven:
+</translate>
 
-
-The music may be part of a complex symphony.↵This score shows part of a famous section of the Symphony No. 9 in D minor by Ludwig van Beethoven:
-
-
+<score vorbis="1" lang="lilypond">
 <<
 \new StaffGroup <<
   \new Staff {
@@ -159,55 +247,67 @@ The music may be part of a complex symphony.↵This score shows part of a famous
   }
 >>
 >>
- 
-0:00
+</score>
 
+<translate>
+== Languages in the world == <!--T:68-->
 
+<!--T:69-->
+The Egyptians used pictures to write their language.</translate>
+<translate>
+<!--T:70-->
+The pictures are called hieroglyphics.</translate>
+<translate>
+<!--T:71-->
+This is what they look like:
+</translate>
+<!-- Hieroglyphics are shown as PNG images on wiki.  Not all wikis support hieroglyphics. -->
+<hiero>
+A1-B2-D4-E5
+</hiero><hiero>
+F6 p*p*p:t*t*t
+</hiero>
 
-Languages in the world[edit]
-The Egyptians used pictures to write their language.
-
-The pictures are called hieroglyphics.↵This is what they look like:
-
-
- 
-
-
-A1	B2	D4	E5
-Insert paragraph
-F6	p p p
-t t t
-Once upon a time, Greek and Latin were spoken by most traders in the Western world.↵Before then, traders learned the languages of nearby cities.
-
+<translate>
+<!--T:72-->
+Once upon a time, Greek and Latin were spoken by most traders in the Western world.</translate>
+<translate>
+<!--T:73-->
+Before then, traders learned the languages of nearby cities.</translate>
+<translate>
+<!--T:74-->
 Ancient traders did not travel around the world.
-Some languages are spoken in many parts of the world. These are called world languages. As of 2015, English is the most common world language. Previously, French was the most popular language in the West. Chinese was used by traders in all of East Asia for centuries. Arabic is common in the Middle East, Northern Africa, and other parts of the world.
 
-World health[edit]
-Insert paragraph
-International health organisations
+<!--T:75-->
+Some languages are spoken in many parts of the world. These are called ''world languages''. As of 2015, English is the most common world language. Previously, French was the most popular language in the West. Chinese was used by traders in all of East Asia for centuries. Arabic is common in the Middle East, Northern Africa, and other parts of the world.
 
-World Health Organisation
-International Red Cross and Red Crescent Movement
-Médecins Sans Frontières‎
-v · d · e
-The World Health Organisation (French: Organisation mondiale de la santé) is an international organisation for public health.[1] It is part of the United Nations. The World Health Organisation began in 1948.[1]
+== World health == <!--T:76-->
+</translate>
+{{Sidebar|content1 = World Health Organisation|content2 = International Red Cross and Red Crescent Movement|content3 = Médecins Sans Frontières‎|title = International health organisations|image = [[File:Esclapius stick 1 coloured.svg|30px]]}}
 
-Its goal is for everyone in the world to be healthy and safe. It studies public health and tells governments and other organisations how to help people become healthy.
-The organisation counts the number of people with health problems. These health problems include influenza, HIV infection, and depression. It also counts the number of people who have other problems, such as dirty water, hunger, and violence.
+<translate><!--T:77-->
+The World Health Organisation (French:</translate> <span lang="fr" dir="ltr">Organisation mondiale de la santé</span>) <translate><!--T:78-->
+is an international organisation for public health.</translate><ref name="Kluwer Law book">Burci, Gian Luca; Vignes, Claude-Henri (2004). [https://books.google.com/books?id=Xou_nD9jJF0C ''World Health Organization'']. Kluwer Law International. ISBN 9789041122735. Pages 15–20.</ref> <translate><!--T:79-->
+It is part of the United Nations. The World Health Organisation began in 1948.</translate><ref name="Kluwer Law book" /> <translate><!--T:80-->
+Its goal is for everyone in the world to be healthy and safe. It studies public health and tells governments and other organisations how to help people become healthy.  
 
-Mental health is also important.
+<!--T:81-->
+The organisation counts the number of people with health problems. These health problems include influenza, HIV infection, and depression. It also counts the number of people who have other problems, such as dirty water, hunger, and violence.  
 
-[2]
+<!--T:82-->
+Mental health is also important.</translate><ref>{{Cite journal|title = Mortality in mental disorders and global disease burden implications: a systematic review and meta-analysis|url = http://www.ncbi.nlm.nih.gov/pubmed/25671328|journal = JAMA psychiatry|date = 2015-04-01|issn = 2168-6238|pmc = 4461039|pmid = 25671328|pages = 334-341|volume = 72|issue = 4|doi = 10.1001/jamapsychiatry.2014.2502|first = Elizabeth Reisinger|last = Walker|first2 = Robin E.|last2 = McGee|first3 = Benjamin G.|last3 = Druss}}  {{Open access}}</ref> <translate><!--T:83-->
+People with mental health problems such as depression often die ten years early.  
 
-People with mental health problems such as depression often die ten years early.
-The World Bank is also interested in health.
-
-[3]
-
+<!--T:84-->
+The World Bank is also interested in health.</translate><ref>{{Cite journal|title = Essential surgery: key messages from Disease Control Priorities, 3rd edition|url = http://www.ncbi.nlm.nih.gov/pubmed/25662414|journal = Lancet (London, England)|date = 2015-05-30|issn = 1474-547X|pmid = 25662414|pages = 2209-2219|volume = 385|issue = 9983|doi = 10.1016/S0140-6736(15)60091-5|first = Charles N.|last = Mock|first2 = Peter|last2 = Donkor|first3 = Atul|last3 = Gawande|first4 = Dean T.|last4 = Jamison|first5 = Margaret E.|last5 = Kruk|first6 = Haile T.|last6 = Debas}}</ref> <translate><!--T:85-->
 Poor health affects the economy of a country.
-Poetry[edit]
-This poem by John Donne mentions the world:
 
+== Poetry == <!--T:86--></translate>
+<translate><!--T:87-->
+This poem by John Donne mentions the world:</translate>
+
+<poem>
+<translate><!--T:88-->
 Her death hath taught us dearly that thou art
 Corrupt and mortal in thy purest part.
 Let no man say, the world itself being dead,
@@ -216,83 +316,100 @@ The world's infirmities, since there is none
 Alive to study this dissection;
 For there's a kind of world remaining still,
 Though she which did inanimate and fill
-The world, be gone...
+The world, be gone...</translate>
+</poem><translate><!--T:89-->
+The entire poem can be [[<tvar|anatomy>s:An Anatomy of the World—The First Anniversery</>|read at Wikisource]].
 
-Insert paragraph
-The entire poem can be read at Wikisource.
-Shape of our world[edit]
-Insert paragraph
-Our world is not a perfect sphere. It is slightly flattened.
-This is the mathematical formula for measuring the flatness of a sphere:
+== Shape of our world == <!--T:90--></translate>
+<translate><!--T:91-->
+Our world is not a perfect sphere. It is slightly flattened. 
 
+<!--T:92-->
+This is the mathematical formula for measuring the flatness of a sphere:</translate>
 
-{\displaystyle {\begin{aligned}f&={\frac {a-b}{a}}.\end{aligned}}}
+<math display="block">\begin{align}
+ f&=\frac{a-b}{a}.
+\end{align}</math>
 
-
-For our world, {\textstyle f\,\!} is approximately 0.3%. The Moon is rounder. For the Moon, {\textstyle f\,\!} is approximately 0.1%. Jupiter is flatter. For Jupiter, {\textstyle f\,\!} is approximately 6.5%.
-
-Local planets[edit]
-Our world is a planet. There are several types of planets in our solar system:
-
-Terrestrial planets
-Giant planets
-Gas giants
-Ice giants
+For our world, <math display="inline">f\,\!</math> is approximately 0.3%. The Moon is rounder. For the Moon, <math display="inline">f\,\!</math> is approximately 0.1%. Jupiter is flatter. For Jupiter, <math display="inline">f\,\!</math> is approximately 6.5%.
+<translate>
+== Local planets == <!--T:93--></translate>
+<translate><!--T:94-->
+Our world is a planet. There are several types of planets in our solar system:</translate>
+* <translate><!--T:95-->
+Terrestrial planets</translate>
+* <translate><!--T:96-->
+Giant planets</translate>
+** <translate><!--T:97-->
+Gas giants</translate>
+** <translate><!--T:98-->
+Ice giants</translate>
+<translate><!--T:99-->
 These are the planets in our solar system:
+</translate>
+* <translate><!--T:100-->
+Four terrestrial planets</translate>
+*# <translate><!--T:101-->
+Mercury</translate>
+*# <translate><!--T:102-->
+Venus</translate>
+*# <translate><!--T:103-->
+Earth</translate>
+*#* <translate><!--T:104-->
+One satellite, called the Moon</translate>
+*# <translate><!--T:105-->
+Mars</translate>
+* <translate><!--T:106-->
+Two gas giants</translate>
+*# <translate><!--T:107-->
+Jupiter</translate>
+*#* <translate><!--T:108-->
+Four large satellites</translate>
+*#* <translate><!--T:109-->
+63 other satellites</translate>
+*# <translate><!--T:110-->
+Saturn</translate>
+*#* <translate><!--T:111-->
+62 satellites. Some are very small.</translate> 
+*#* <translate><!--T:112-->
+Seven are large. The largest, called ''Titan'', is larger than the planet Mercury.</translate>
+* <translate><!--T:113-->
+Two ice giants</translate>
+*# <translate><!--T:114-->
+Uranus</translate>
+*#* <translate><!--T:115-->
+Five satellites</translate>
+*#* <translate><!--T:116-->
+22 other satellites</translate>
+*# <translate><!--T:117-->
+Neptune</translate>
+*#* <translate><!--T:118-->
+One satellite, called ''Triton''</translate>
 
-Four terrestrial planets
-Mercury
-Venus
-Earth
-One satellite, called the Moon
-Mars
-Two gas giants
-Jupiter
-Four large satellites
-63 other satellites
-Saturn
-62 satellites. Some are very small.
-Seven are large. The largest, called Titan, is larger than the planet Mercury.
-Two ice giants
-Uranus
-Five satellites
-22 other satellites
-Neptune
-One satellite, called Triton
-Gallery[edit]
-Insert paragraph
-Local planets (not to scale)
+<translate>
+== Gallery == <!--T:119-->
+</translate>
+<gallery caption="Local planets (not to scale)">
+File:Reprocessed Mariner 10 image of Mercury.jpg|Mercury
+File:Venus globe.jpg|Venus
+File:North America from low orbiting satellite Suomi NPP.jpg|Earth
+File:Mars 23 aug 2003 hubble.jpg|Mars
+File:Jupiter New Horizons.jpg|Jupiter
+File:Saturn during Equinox.jpg|Saturn
+File:Uranus with dark rings.jpg|Uranus
+File:Neptune Full.jpg|Neptune
+</gallery>
 
-Mercury
- 
+<translate>
+== Footnotes == <!--T:120-->
+</translate>
+<references />
 
-Venus
- 
-
-Earth
- 
-
-Mars
- 
-
-Jupiter
- 
-
-Saturn
- 
-
-Uranus
- 
-
-Neptune
-Insert paragraph
-Footnotes[edit]
-Insert paragraph
-Burci, Gian Luca; Vignes, Claude-Henri (2004). World Health Organization. Kluwer Law International. ISBN 9789041122735. Pages 15–20.
-Walker, Elizabeth Reisinger (2015-04-01). "Mortality in mental disorders and global disease burden implications: a systematic review and meta-analysis". JAMA psychiatry 72 (4): 334-341. doi:10.1001/jamapsychiatry.2014.2502. ISSN 2168-6238. PMID 25671328. PMC:4461039.  
-Mock, Charles N. (2015-05-30). "Essential surgery: key messages from Disease Control Priorities, 3rd edition". Lancet (London, England) 385 (9983): 2209-2219. doi:10.1016/S0140-6736(15)60091-5. ISSN 1474-547X. PMID 25662414.
-Insert paragraph
-External links[edit]
-Insert paragraph
-Example link – an external link to example.com
-[1] – an external link without a label
+<translate>== External links == <!--T:121-->
+</translate>
+* <translate><!--T:122-->
+[<tvar|exlink>https://www.example.com</> Example link] – an external link to example.com</translate>
+* <translate><!--T:123-->
+[<tvar|exlink2>https://www.example.com</>] – an external link without a label</translate>
+[[Category:Documentation]]
+[[Category:VisualEditor]]
