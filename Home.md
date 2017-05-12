@@ -1,9 +1,9 @@
-![CpML Logo] (http://www.cpml.org/logo.png)
+![cpml](http://www.cpml.org/logo.png)
 
 Version | Technical Committee Recommendation | Governance Board Approval | Publication
-:---:|:---:|:---:|:---:
+:---|---:|---:|---:
  5.3.0| September 8th 2014| October 9th 2014 | October 25th 2014
-
+ 6.3.0| September 16th 2016| September 20th 2016 | May 12th 2017
 ### Copyright notice
 
 Copyright © CpML STANDARD 2014. All Rights Reserved.
