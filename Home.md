@@ -2,9 +2,9 @@
 
 Version | Technical Committee Recommendation | Governance Board Approval | Publication
 :---|---:|---:|---:
- 5.3.0| September 8th 2014| October 9th 2014 | October 25th 2014
- 6.3.0| September 16th 2016| September 20th 2016 | May 12th 2017
- 6.4.3| TBC |TBC | September 21th 2017
+ 5.3.0| Sep 8th 2014| Oct 9th 2014 | Oct 25th 2014
+ 6.3.0| Sep 16th 2016| Sep 20th 2016 | May 12th 2017
+ 6.4.3| TBC |TBC | Sep 21th 2017
 ### Copyright notice
 
 Copyright © CpML STANDARD 2014. All Rights Reserved.
